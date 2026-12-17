@@ -1,0 +1,33 @@
+<RCC>
+  <qresource prefix="/">
+    <file>Assets/App_Icon.ico</file>
+    <file>Assets/Splash_Screen.png</file>
+    <file>Assets/Fonts/Sono-Bold.ttf</file>
+    <file>Assets/Fonts/Sono-ExtraBold.ttf</file>
+    <file>Assets/Fonts/Sono-ExtraLight.ttf</file>
+    <file>Assets/Fonts/Sono-Light.ttf</file>
+    <file>Assets/Fonts/Sono-Medium.ttf</file>
+    <file>Assets/Fonts/Sono-Regular.ttf</file>
+    <file>Assets/Fonts/Sono-SemiBold.ttf</file>
+    <file>Assets/Images/ND/ND_HSI Crosshair.png</file>
+    <file>Assets/Images/ND/ND_HSI.png</file>
+    <file>Assets/Images/ND/ND_HSI_Track Dial.png</file>
+    <file>Assets/Images/ND/ND_HSI_Wind Dial.png</file>
+    <file>Assets/Images/PFD/PFD_Background.png</file>
+    <file>Assets/Images/PFD/PFD_Crosshair_Green.png</file>
+    <file>Assets/Images/PFD/PFD_Crosshair_White.png</file>
+    <file>Assets/Images/PFD/PFD_FCS_Background.png</file>
+    <file>Assets/Images/PFD/PFD_FCS_Left Arrow.png</file>
+    <file>Assets/Images/PFD/PFD_FCS_Right Arrow.png</file>
+    <file>Assets/Images/PFD/PFD_FCS_Rudder Arrow.png</file>
+    <file>Assets/Images/PFD/PFD_HSI Dial.png</file>
+    <file>Assets/Images/PFD/PFD_HSI.png</file>
+    <file>Assets/Images/PFD/PFD_HSI_Track Dial.png</file>
+    <file>Assets/Images/PFD/PFD_Pitch_Green.png</file>
+    <file>Assets/Images/PFD/PFD_Pitch_White.png</file>
+    <file>Assets/Images/PFD/PFD_Roll Dial_Green.png</file>
+    <file>Assets/Images/PFD/PFD_Roll Dial_White.png</file>
+    <file>Assets/Images/PFD/PFD_Roll_Green.png</file>
+    <file>Assets/Images/PFD/PFD_Roll_White.png</file>
+  </qresource>
+</RCC>
